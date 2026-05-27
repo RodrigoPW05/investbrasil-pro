@@ -1,0 +1,136 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --bg: #f6f7f3;
+  --fg: #172033;
+  --muted: #637064;
+  --line: #d8dfd4;
+  --panel: #ffffff;
+  --brand: #1f513f;
+  --brand-soft: #e7f2eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--fg);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.glass {
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, .92);
+  box-shadow: 0 10px 30px rgba(23, 32, 51, .07);
+  backdrop-filter: blur(12px);
+}
+
+.soft-card {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  box-shadow: 0 8px 24px rgba(23, 32, 51, .05);
+}
+
+.market-grid {
+  background: #f6f7f3;
+}
+
+.focus-ring {
+  @apply focus:outline-none focus:ring-2 focus:ring-[#1f513f]/40 focus:ring-offset-2 focus:ring-offset-[#f6f7f3];
+}
+
+/* Light visual system for legacy dark utility classes used by internal pages. */
+.dark .bg-ink,
+.dark .bg-slate-950,
+.dark .bg-slate-950\/60,
+.dark .bg-slate-950\/70,
+.dark .bg-slate-950\/80,
+.dark .bg-panel,
+.dark .bg-panel\/80,
+.dark .bg-ink\/88,
+.dark .bg-ink\/95 {
+  background-color: #ffffff !important;
+}
+
+.dark .text-white,
+.dark .text-slate-100,
+.dark .text-slate-200 {
+  color: #172033 !important;
+}
+
+.dark .text-slate-300,
+.dark .text-slate-400,
+.dark .text-slate-500 {
+  color: #637064 !important;
+}
+
+.dark .text-ocean {
+  color: #1f513f !important;
+}
+
+.dark .text-ink {
+  color: #172033 !important;
+}
+
+.dark .text-gold {
+  color: #9a6a16 !important;
+}
+
+.dark .text-mint {
+  color: #1f6b4a !important;
+}
+
+.dark .text-danger {
+  color: #b42318 !important;
+}
+
+.dark .bg-ocean,
+.dark .bg-ocean\/10,
+.dark .bg-ocean\/12,
+.dark .bg-ocean\/14 {
+  background-color: #e7f2eb !important;
+  color: #1f513f !important;
+}
+
+.dark .bg-gold {
+  background-color: #1f513f !important;
+  color: #ffffff !important;
+}
+
+.dark .bg-mint\/12 {
+  background-color: #e7f2eb !important;
+}
+
+.dark .border-slate-700,
+.dark .border-slate-800,
+.dark .border-slate-800\/80,
+.dark .border-ocean\/30 {
+  border-color: #d8dfd4 !important;
+}
+
+.dark input,
+.dark select {
+  background-color: #fbfcf8 !important;
+  border-color: #cad4c7 !important;
+  color: #172033 !important;
+}
+
+.dark input::placeholder {
+  color: #7a8578 !important;
+}
